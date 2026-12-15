@@ -1,0 +1,16 @@
+# Core data processing
+numpy>=1.24,<2.0
+pandas>=1.5
+Pillow>=9.0
+
+# Visualization
+matplotlib>=3.7
+
+# Machine learning
+scikit-learn>=1.2
+torch
+torchvision
+
+# Notebook environment
+jupyter
+ipykernel
